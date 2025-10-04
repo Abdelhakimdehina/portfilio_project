@@ -1,0 +1,283 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:rgb(14, 92, 96);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+    padding: 10px;
+    max-width: 1200px;
+
+}
+.navigation ul {
+   display: flex;
+    
+    gap: 20px;
+    list-style: none;
+}
+.navigation a{
+    text-decoration: none;
+    color: #eeeeee;
+}
+
+.navigation a:hover{
+    color: #3633ff;
+}
+hr{
+   opacity:10%;
+  
+}
+.hero{
+    display: flex;
+   justify-content: space-between;
+
+
+}
+.subhero{
+   display: flex;
+    flex-direction: column;
+
+
+}
+.name{
+
+    color: white;
+    font-size: 3rem;
+    margin-top: 100px;
+    margin-left: 20px;
+}
+.title{
+    color: #00adb5;
+    font-size: 4rem;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.herobtn{
+   display: flex;
+    gap: 20px;
+
+}
+.hireme{
+    background-color: #00adb5;
+    color: #eeeeee;
+    border: none;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+.aboutme{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.textcontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+    color: #eeeeee;
+    margin-left: 20px;
+}
+.texttitle{
+
+    display: flex;
+
+    font-size: 2rem;
+   
+   
+}
+.aboutname{
+    color: #00adb5;
+   
+}
+.aboutmepar{
+    font-size: 1.2rem;
+    line-height: 1.5;
+    text-align: justify;
+    margin-right: 20px;
+
+}
+.works{
+background-image: url("assets/svg/background.svg");
+
+}
+.workscontainer{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: left;
+    gap: 20px;
+    padding: 20px;
+}
+.worktitle{
+
+  display: flex;
+   align-items: center;
+   justify-content: left;
+    margin-left: 20px;
+}
+.works ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    margin-left: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.works li{
+    background-color: #eeeeee6e;
+    border-radius: 16px;
+backdrop-filter: blur(10px);
+    flex: 0 0 auto;
+}
+.works li img{
+    height: 200px;
+    width: 300px;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    object-fit: contain;
+}
+.works li img:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.contactcontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    max-width: 1200px;
+}
+.contacttitle{
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    gap: 20px;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    gap: 20px;
+
+    
+}
+.contact h3,.contact a{
+    color: #eeeeee;
+    text-decoration: none;
+}
+.emailandphone{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.socialmedia{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.socialmedia img{
+    width: 24px;
+    height: 24px;
+}
+.socialmedia a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    backdrop-filter: blur(10px);
+     padding: 10px
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    color: #eeeeee;
+    font-size: 1rem;
+    text-align: center;
+}
+@media (max-width: 1023px) {
+    }
+    .hero{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .name{
+        font-size: 2.5rem;
+        margin-top: 50px;
+        margin-left: 0;
+    }
+    .title{
+        font-size: 3rem;
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    .aboutme{
+        flex-direction: column;
+        text-align: center;
+    }
+    .textcontainer{
+        margin-left: 0;
+        margin-right: 0;
+        max-width: 90%;
+        align-items: center;
+    }
+    .works ul{
+        justify-content: center;
+        margin-left: 0;
+    }
+    .worktitle{
+        justify-content: center;
+        margin-left: 0;
+    }
+    .contact{
+        flex-direction: column;
+        text-align: center;
+    }
+    .contacttitle{
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .emailandphone{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .socialmedia{
+        flex-direction: column;
+        gap: 10px;
+    }
+    #up{
+      width: 40px;
+      height: 40px;
+        position: fixed;
+        bottom: 10px;
+        background-color: #00adb5;
+        border-radius: 50%;
+        right: 10px;
+        display: none;
+    }
+
+
